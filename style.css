@@ -164,7 +164,7 @@ footer .ki{max-width:32rem}
   body{font-size:1.125rem}
   .intro,.book,footer .wrap{grid-template-columns:1fr}
   .intro figure{max-width:20rem}
-  .book .cover{max-width:16rem}
+  .book .cover{max-width:16rem;order:2;margin:0 auto}
   .top nav{gap:1rem;font-size:.85rem}
   .read .vig{width:6.5rem;margin-right:0}
   .hero img{object-position:50% 50%}
