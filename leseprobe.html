@@ -111,13 +111,17 @@
 <p class="small" style="color:#b9ad9c;margin-top:2rem;max-width:34rem">Wenn dich etwas belastet: Die Telefonseelsorge ist rund um die Uhr erreichbar, in Deutschland unter 0800 111 0 111, in Österreich unter 142, in der Schweiz unter 143.</p>
 </div></section>
 </main>
+<div id="cc" class="cc" role="dialog" aria-label="Cookie-Hinweis" hidden>
+<p>Darf ich mit einem Cookie von Google messen, ob meine Werbung funktioniert? Das hilft mir, das Buch bekannt zu machen. Mehr passiert damit nicht. <a href="datenschutz.html">Mehr dazu</a></p>
+<div class="ccb"><button type="button" class="btn" data-cc="all">Ja, gern</button><button type="button" class="btn ghost" data-cc="min">Nein, danke</button></div>
+</div>
 <footer><div class="wrap">
 <div class="ki"><p class="hand">Deine Lena</p>
 <p>Lena Holm ist eine erfundene Figur. Ihre Lebensgeschichte und alle Menschen in ihren Geschichten sind ausgedacht. Bilder und Videos entstehen mit Unterstützung künstlicher Intelligenz.</p></div>
 <ul>
 <li><a href="e-book.html">Das E-Book</a></li><li><a href="leseprobe.html">Leseprobe</a></li>
 <li><a href="https://www.instagram.com/lenaholm2090/" rel="noopener">Instagram</a></li><li><a href="https://www.tiktok.com/@lenaholm.2090" rel="noopener">TikTok</a></li><li><a href="https://www.youtube.com/@LenaHolm2090" rel="noopener">YouTube</a></li>
-<li><a href="impressum.html">Impressum</a></li><li><a href="datenschutz.html">Datenschutz</a></li>
+<li><a href="impressum.html">Impressum</a></li><li><a href="datenschutz.html">Datenschutz</a></li><li><a href="#" data-cc-open>Cookie-Einstellungen</a></li>
 </ul>
 </div></footer>
 <script>
@@ -136,6 +140,39 @@
     var u = new URL(a.href);
     u.searchParams.set('ds24tr', k);
     a.href = u.toString();
+  });
+})();
+</script><script>
+(function () {
+  var KEY = 'lh_consent', box = document.getElementById('cc'), loaded = false;
+  function get() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
+  function set(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
+  function load() {
+    if (loaded) return; loaded = true;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { dataLayer.push(arguments); };
+    gtag('consent', 'default', { ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'denied', analytics_storage: 'denied' });
+    gtag('js', new Date());
+    gtag('config', 'AW-18623675832');
+    var s = document.createElement('script');
+    s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=AW-18623675832';
+    document.head.appendChild(s);
+    document.querySelectorAll('a[href*="checkout-ds24.com"], a[href*="digistore24.com"]').forEach(function (a) {
+      a.addEventListener('click', function () {
+        gtag('event', 'conversion', { send_to: 'AW-18623675832/2DL-CIn53dAdELj7urBF', value: 1.0, currency: 'EUR' });
+      });
+    });
+  }
+  var c = get();
+  if (c === 'all') load(); else if (c !== 'min') box.hidden = false;
+  box.addEventListener('click', function (e) {
+    var v = e.target.getAttribute('data-cc');
+    if (!v) return;
+    set(v); box.hidden = true;
+    if (v === 'all') load(); else if (loaded) location.reload();
+  });
+  document.querySelectorAll('[data-cc-open]').forEach(function (a) {
+    a.addEventListener('click', function (e) { e.preventDefault(); box.hidden = false; });
   });
 })();
 </script></body>

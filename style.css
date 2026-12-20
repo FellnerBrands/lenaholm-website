@@ -171,3 +171,14 @@ footer .ki{max-width:32rem}
   .hero::after{background:linear-gradient(180deg,rgba(20,24,28,.4) 0%,rgba(20,24,28,.15) 25%,rgba(20,24,28,.55) 55%,rgba(20,24,28,.85) 100%)}
 }
 @media print{.top,footer,.actions{display:none}}
+
+/* Cookie-Hinweis */
+.cc{position:fixed;left:1rem;right:1rem;bottom:1rem;z-index:50;max-width:38rem;margin:0 auto;background:var(--cream);color:var(--ink);border:1px solid var(--rule);border-radius:6px;box-shadow:0 8px 30px rgba(0,0,0,.22);padding:1.1rem 1.25rem 1.2rem;font-size:1rem;line-height:1.45}
+.cc[hidden]{display:none}
+.cc p{margin:0 0 .9rem}
+.cc .ccb{display:flex;flex-wrap:wrap;gap:.6rem}
+.cc button{cursor:pointer;font-size:.95rem;padding:.8rem 1rem;flex:1 1 0;white-space:nowrap}
+@media(max-width:480px){.cc{left:.5rem;right:.5rem;bottom:.5rem;padding:.8rem .9rem .9rem;font-size:.92rem}.cc p{margin-bottom:.65rem}.cc button{font-size:.85rem;padding:.7rem .4rem}}
+.cc .btn.ghost{color:var(--ink);border-color:var(--ink)}
+.cc .btn.ghost:hover{background:rgba(0,0,0,.06)}
+@media print{.cc{display:none}}
