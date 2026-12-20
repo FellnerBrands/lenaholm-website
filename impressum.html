@@ -57,6 +57,13 @@
     u.searchParams.set('ds24tr', k);
     a.href = u.toString();
   });
+  // Schlüssel auch an interne Links hängen, damit er beim Weg über Leseprobe/Startseite nicht verloren geht
+  document.querySelectorAll('a[href]').forEach(function (a) {
+    if (a.host !== location.host || a.protocol !== location.protocol) return;
+    var u = new URL(a.href);
+    u.searchParams.set('ds24tr', k);
+    a.href = u.toString();
+  });
 })();
 </script></body>
 </html>
