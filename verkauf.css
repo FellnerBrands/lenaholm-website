@@ -71,18 +71,28 @@
 .vk-tablet::before{content:"";position:absolute;top:.33rem;left:50%;width:.3rem;height:.3rem;margin-left:-.15rem;border-radius:50%;background:#3a4750}
 .vk-tablet img{border-radius:.35rem}
 
-/* 6 Für wen */
-.vk-fit{display:grid;gap:2rem;margin-top:1.6rem}
-.vk-fit .h{font-family:'CG',Georgia,serif;font-weight:600;font-size:1.5rem;line-height:1.15;margin:0 0 .5rem}
-.vk-fit ul{list-style:none;padding:0;margin:0}
-.vk-fit li{position:relative;padding:.55rem 0 .55rem 1.5rem;border-top:1px solid var(--rule)}
-.vk-fit li::before{content:"–";position:absolute;left:0;color:var(--terra)}
+/* Nach dreißig Tagen: Liste mit ruhigen Häkchen */
+.vk-done{list-style:none;padding:0;margin:1.2rem 0 1.6rem}
+.vk-done li{position:relative;font-size:1.125rem;line-height:1.45;padding:.7rem 0 .7rem 2rem;border-top:1px solid var(--rule)}
+.vk-done li:last-child{border-bottom:1px solid var(--rule)}
+.vk-done li::before{content:"";position:absolute;left:.3rem;top:1.02rem;width:.42rem;height:.8rem;border:solid var(--terra);border-width:0 2px 2px 0;transform:rotate(42deg)}
+
+/* Zusage unter dem Kaufknopf */
+.vk-safe{display:flex;align-items:flex-start;gap:.5rem;font-family:'Pop',sans-serif;font-weight:500;font-size:1rem;line-height:1.35;color:var(--ink);margin:1rem 0 0}
+.vk-safe svg{flex:none;width:1.35em;height:1.35em;color:var(--terra)}
+.vk-safe.klein{font-weight:400;font-size:.8rem;gap:.35rem;margin-top:.6rem}
 
 /* 7 Angebot */
 .vk .offer h2{font-size:clamp(1.8rem,4vw,2.3rem);margin-bottom:.35em}
 .vk-sub{font-family:'CG',Georgia,serif;font-style:italic;font-weight:500;font-size:1.3rem;line-height:1.3;color:var(--muted);margin:0 0 1.1rem}
 .vk .offer .actions{margin-top:0}
 .vk .offer .buynote{max-width:none}
+.vk-how{max-width:46rem;margin:clamp(2.8rem,6vw,3.8rem) auto 0}
+.vk .vk-how h2{font-size:clamp(1.8rem,4vw,2.3rem);margin-bottom:.4em}
+.vk-steps{list-style:none;counter-reset:s;padding:0;margin:0}
+.vk-steps li{counter-increment:s;display:grid;grid-template-columns:3rem 1fr;gap:.5rem;align-items:center;padding:1rem 0;border-top:1px solid var(--rule)}
+.vk-steps li:last-child{border-bottom:1px solid var(--rule)}
+.vk-steps li::before{content:counter(s);font-family:'CG',Georgia,serif;font-weight:600;font-size:2.6rem;line-height:1;color:var(--terra)}
 
 /* 8 Leserstimmen (nur wenn vorhanden) */
 .vk-stimmen{list-style:none;padding:0;margin:2rem 0 0;display:grid;gap:1rem}
@@ -121,7 +131,6 @@
   .vk-pages img+img{margin:9% 0 0 -5%}
   .vk-get{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(2.5rem,6vw,5rem);align-items:center}
   .vk-get>div:first-child{max-width:40rem}
-  .vk-fit{grid-template-columns:1fr 1fr;gap:3rem}
 }
 @media (min-width:1024px){
   .vk-cards{grid-template-columns:repeat(6,1fr)}
