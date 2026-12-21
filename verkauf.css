@@ -93,6 +93,9 @@
 .vk-steps li{counter-increment:s;display:grid;grid-template-columns:3rem 1fr;gap:.5rem;align-items:center;padding:1rem 0;border-top:1px solid var(--rule)}
 .vk-steps li:last-child{border-bottom:1px solid var(--rule)}
 .vk-steps li::before{content:counter(s);font-family:'CG',Georgia,serif;font-weight:600;font-size:2.6rem;line-height:1;color:var(--terra)}
+.vk-gift p{margin:0 0 .9rem}
+.vk-gift .vk-now{font-family:'Pop',sans-serif;font-weight:500;font-size:1.05rem;line-height:1.35;color:var(--terra);margin:1.2rem 0 0}
+.vk .vk-gift .actions{margin-top:1.2rem}
 
 /* 8 Leserstimmen (nur wenn vorhanden) */
 .vk-stimmen{list-style:none;padding:0;margin:2rem 0 0;display:grid;gap:1rem}
