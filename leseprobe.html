@@ -158,8 +158,21 @@
     s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=AW-18623675832';
     document.head.appendChild(s);
     document.querySelectorAll('a[href*="checkout-ds24.com"], a[href*="digistore24.com"]').forEach(function (a) {
-      a.addEventListener('click', function () {
-        gtag('event', 'conversion', { send_to: 'AW-18623675832/2DL-CIn53dAdELj7urBF', value: 1.0, currency: 'EUR' });
+      // Kaufklick sicher melden: Weiterleitung wartet, bis Google die Meldung bestätigt, höchstens 800 ms
+      a.addEventListener('click', function (e) {
+        var ev = { send_to: 'AW-18623675832/2DL-CIn53dAdELj7urBF', value: 1.0, currency: 'EUR' };
+        // Neuer Tab (Strg/Mittelklick/_blank) oder Google-Skript nicht geladen (z. B. Werbeblocker): Link normal laufen lassen
+        if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0 || a.target === '_blank' || !window.google_tag_manager) {
+          gtag('event', 'conversion', ev);
+          return;
+        }
+        e.preventDefault();
+        var url = a.href, done = false;   // href erst im Klick lesen, damit ds24tr enthalten ist
+        function go() { if (done) return; done = true; location.href = url; }
+        ev.transport_type = 'beacon';
+        ev.event_callback = go;
+        gtag('event', 'conversion', ev);
+        setTimeout(go, 800);
       });
     });
   }
