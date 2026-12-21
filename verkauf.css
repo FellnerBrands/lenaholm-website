@@ -1,0 +1,134 @@
+/* Verkaufsseite (build_site.py: verkaufsseite) – ergänzt style.css. Handy zuerst, alles unter .vk bzw. .vk-page */
+.vk{font-size:1.1875rem}
+.vk section{padding:clamp(3.75rem,9vw,6.5rem) 0}
+.vk .col{max-width:45.5rem;margin:0 auto;padding:0 1.5rem}   /* 680 px Text + Rand */
+.vk h2{font-size:clamp(2.1rem,4.4vw,2.9rem);text-wrap:balance}
+.vk .actions{margin-top:1.6rem}
+.vk .nw{white-space:nowrap}
+.vk-more{font-family:'Pop',sans-serif;font-size:.9rem;margin:.9rem 0 0}
+.vk-lead{font-size:1.35rem;line-height:1.45;margin-bottom:0}
+.vk-quote{font-family:'CG',Georgia,serif;font-style:italic;font-weight:500;font-size:clamp(1.75rem,4.6vw,2.4rem);line-height:1.22;color:var(--terra);margin:2.8rem 0 0;text-wrap:balance}
+
+/* 1 Erster Bildschirm */
+.vk .vk-hero{padding:0 0 2.5rem}
+.vk-hero .wrap{padding:0}
+.vk-hero img{width:100%;height:clamp(9.5rem,calc(100svh - 27.5rem),23rem);object-fit:cover;object-position:50% 20%}
+.vk-hero-text{padding:0 1.5rem}
+.vk-hero h1{font-size:1.72rem;line-height:1.1;margin:1rem 0 .45rem;text-wrap:balance}
+.vk-hero .sub{font-size:1.125rem;line-height:1.38;margin:0 0 .7rem}
+.vk-price{display:flex;align-items:center;gap:.25rem .6rem;margin:0;line-height:1.15}
+.vk-price s{color:var(--muted);font-size:1.15rem;white-space:nowrap}
+.vk-price b{font-family:'CG',Georgia,serif;font-weight:600;font-size:2.35rem;line-height:1;color:var(--terra);white-space:nowrap}
+.vk-price span{font-family:'Pop',sans-serif;font-size:.8rem;line-height:1.3;color:var(--muted)}
+.vk .vk-hero .actions{margin-top:.8rem}
+.vk-hero .btn{flex:1 1 auto;text-align:center;font-size:1.05rem}
+
+/* 2 Karten */
+.vk-cards{list-style:none;padding:0;margin:2.2rem 0 0;display:grid;gap:1rem}
+.vk-cards li{background:#fbf7f0;border:1px solid var(--rule);border-radius:4px;padding:1.3rem 1.4rem 1.2rem}
+.vk-cards .hd{display:flex;align-items:flex-end;justify-content:space-between;margin:-.5rem -.4rem .6rem 0}
+.vk-cards img{width:6.25rem;height:6.25rem;mix-blend-mode:multiply}
+.vk-cards p{margin:0 0 .7rem}
+.vk-cards .yr{font-family:'Pop',sans-serif;font-weight:500;font-size:.8rem;letter-spacing:.09em;color:var(--terra);margin:0 0 .35rem}
+.vk-cards .big{font-family:'CG',Georgia,serif;font-weight:600;font-size:1.75rem;line-height:1.12}
+.vk-cards li{display:flex;flex-direction:column}
+.vk-cards .tag,.vk-stimmen .tag{font-style:italic;color:var(--muted);font-size:1.02rem;margin:auto 0 0;padding-top:.2rem}
+
+/* 3 und 10: Bild über die volle Breite, läuft in den dunklen Grund aus */
+.vk .vk-pic{padding-top:0}
+.vk-bleed{position:relative;margin-bottom:clamp(2rem,5vw,3.5rem)}
+.vk-bleed img{width:100%;height:clamp(15rem,56vw,34rem);object-fit:cover}
+.vk-bleed::after{content:"";position:absolute;inset:auto 0 -1px 0;height:45%;background:linear-gradient(180deg,rgba(36,48,57,0),#243039)}
+.vk .dark p{color:var(--fjord-text)}
+.vk-end .vk-bleed img{object-position:50% 88%}
+.vk-end .vk-bleed::after{height:20%}
+.vk-end .hand{color:#f1c9a8;font-size:clamp(2.6rem,9vw,3.4rem);margin-bottom:1.2rem}
+.vk-end .vk-more a{color:#f1c9a8}
+
+/* 4 Ein Tag */
+.vk-story{background:#fbf7f0;border:1px solid var(--rule);border-radius:4px;padding:1.6rem 1.4rem 2rem;margin:1.8rem 0 2rem}
+.vk-story h3{font-family:'Pop',sans-serif;font-weight:500;font-size:.8rem;letter-spacing:.09em;text-transform:uppercase;color:var(--terra);margin-bottom:1.2rem}
+.vk-story .cardline{font-family:'Hand',cursive;color:var(--terra);font-size:clamp(2.3rem,8vw,3rem);line-height:1.1;text-align:center;text-wrap:balance;margin:1.8rem 0 0;transform:rotate(-1.5deg)}
+.vk-pages{margin:2.5rem auto 0;max-width:44rem}
+.vk-pages div{display:flex;align-items:flex-start;justify-content:center;padding:.5rem 0 0}
+.vk-pages img{width:55%;border:1px solid var(--rule);border-radius:2px;box-shadow:0 1px 2px rgba(60,30,10,.12),0 18px 38px -14px rgba(60,30,10,.32);transform:rotate(-2deg)}
+.vk-pages img+img{margin:13% 0 0 -10%;transform:rotate(1.6deg)}
+.vk-pages figcaption{font-size:1.02rem;font-style:italic;color:var(--muted);text-align:center;max-width:30rem;margin:1.8rem auto 0}
+.vk-ask{font-family:'CG',Georgia,serif;font-style:italic;font-weight:500;font-size:clamp(1.9rem,5vw,2.5rem);line-height:1.18;color:var(--terra);margin:2.8rem 0 0;text-wrap:balance}
+.vk-ask span{display:block;font-family:'Pop',sans-serif;font-style:normal;font-weight:500;font-size:.8rem;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin-bottom:.6rem}
+
+/* 5 Was du bekommst */
+.vk-get{display:grid;gap:2.8rem}
+.vk-get ul{list-style:none;padding:0;margin:1.4rem 0 1.6rem}
+.vk-get li{padding:1.1rem 0;border-top:1px solid var(--rule)}
+.vk-get li:last-child{border-bottom:1px solid var(--rule)}
+.vk-get li b{display:block;font-family:'CG',Georgia,serif;font-weight:600;font-size:1.5rem;line-height:1.15;margin-bottom:.25rem}
+.vk-get>div:first-child>p{margin:0}
+.vk-tablet{position:relative;width:min(100%,19rem);margin:0 auto;padding:.85rem;background:#1b2329;border-radius:1.5rem;box-shadow:0 0 0 1px #0f1418,0 26px 50px -18px rgba(20,24,28,.55)}
+.vk-tablet::before{content:"";position:absolute;top:.33rem;left:50%;width:.3rem;height:.3rem;margin-left:-.15rem;border-radius:50%;background:#3a4750}
+.vk-tablet img{border-radius:.35rem}
+
+/* 6 Für wen */
+.vk-fit{display:grid;gap:2rem;margin-top:1.6rem}
+.vk-fit .h{font-family:'CG',Georgia,serif;font-weight:600;font-size:1.5rem;line-height:1.15;margin:0 0 .5rem}
+.vk-fit ul{list-style:none;padding:0;margin:0}
+.vk-fit li{position:relative;padding:.55rem 0 .55rem 1.5rem;border-top:1px solid var(--rule)}
+.vk-fit li::before{content:"–";position:absolute;left:0;color:var(--terra)}
+
+/* 7 Angebot */
+.vk .offer h2{font-size:clamp(1.8rem,4vw,2.3rem);margin-bottom:.35em}
+.vk-sub{font-family:'CG',Georgia,serif;font-style:italic;font-weight:500;font-size:1.3rem;line-height:1.3;color:var(--muted);margin:0 0 1.1rem}
+.vk .offer .actions{margin-top:0}
+.vk .offer .buynote{max-width:none}
+
+/* 8 Leserstimmen (nur wenn vorhanden) */
+.vk-stimmen{list-style:none;padding:0;margin:2rem 0 0;display:grid;gap:1rem}
+.vk-stimmen li{background:var(--sand);border-radius:4px;padding:1.2rem 1.4rem}
+
+/* 9 Tagesliste zum Aufklappen */
+.vk-weeks{max-width:none}
+.vk-weeks summary small{font-family:'Pop',sans-serif;font-weight:400;font-size:.8rem;color:var(--terra);margin-left:.5rem;white-space:nowrap}
+.vk-weeks .week{padding-top:.7rem}
+.vk-weeks .week p.q{font-size:1.125rem;margin:0}
+.vk-weeks .week ol{font-size:1.125rem}
+.vk .faq details p{font-size:1.125rem}
+.vk .faq{max-width:none}
+
+/* Kopf am Handy flacher, damit der erste Bildschirm mehr Platz hat */
+@media (max-width:767px){
+  .vk-page .top .wrap{padding-top:.55rem;padding-bottom:.55rem}
+}
+
+@media (min-width:768px){
+  .vk .vk-hero{padding:clamp(2.5rem,4vw,3rem) 0 clamp(3rem,5vw,4.5rem)}
+  .vk-hero .wrap{padding:0 1.5rem;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(2rem,5vw,4.5rem);align-items:center}
+  .vk-hero img{order:2;height:auto;max-height:min(36rem,78vh);aspect-ratio:4/5;border-radius:3px}
+  .vk-hero-text{padding:0}
+  .vk-hero h1{font-size:clamp(2.5rem,4.4vw,3.7rem);line-height:1.05;margin:0 0 .5em}
+  .vk-hero .sub{font-size:1.35rem;margin-bottom:1.4rem;max-width:28rem}
+  .vk-price b{font-size:3rem}
+  .vk-price s{font-size:1.35rem}
+  .vk-price span{font-size:.9rem}
+  .vk .vk-hero .actions{margin-top:1.4rem}
+  .vk-hero .btn{flex:0 0 auto;padding:1.05rem 2.2rem}
+  .vk-cards{grid-template-columns:repeat(2,1fr);gap:1.25rem}
+  .vk-cards li:first-child{grid-column:1/-1}
+  .vk-story{padding:2.4rem 2.6rem 2.8rem}
+  .vk-pages img{width:46%}
+  .vk-pages img+img{margin:9% 0 0 -5%}
+  .vk-get{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(2.5rem,6vw,5rem);align-items:center}
+  .vk-get>div:first-child{max-width:40rem}
+  .vk-fit{grid-template-columns:1fr 1fr;gap:3rem}
+}
+@media (min-width:1024px){
+  .vk-cards{grid-template-columns:repeat(6,1fr)}
+  .vk-cards li,.vk-cards li:first-child{grid-column:span 2}
+  .vk-cards li:nth-child(n+4){grid-column:span 3}
+}
+
+/* Sanftes Einblenden (Klasse .fade setzt das Skript; ohne Skript bleibt alles sichtbar) */
+@media (prefers-reduced-motion:no-preference){
+  .vk .fade{opacity:0;transform:translateY(10px);transition:opacity .8s ease,transform .8s ease}
+  .vk .fade.in{opacity:1;transform:none}
+}
+@media print{.vk .fade{opacity:1;transform:none}}
