@@ -172,13 +172,48 @@ footer .ki{max-width:32rem}
 }
 @media print{.top,footer,.actions{display:none}}
 
+/* Kaufblock nach der Kapitelübersicht (e-book.html) */
+.buymid{margin-top:3rem;padding-top:2.2rem;border-top:1px solid var(--rule)}
+
 /* Cookie-Hinweis */
 .cc{position:fixed;left:1rem;right:1rem;bottom:1rem;z-index:50;max-width:38rem;margin:0 auto;background:var(--cream);color:var(--ink);border:1px solid var(--rule);border-radius:6px;box-shadow:0 8px 30px rgba(0,0,0,.22);padding:1.1rem 1.25rem 1.2rem;font-size:1rem;line-height:1.45}
 .cc[hidden]{display:none}
 .cc p{margin:0 0 .9rem}
 .cc .ccb{display:flex;flex-wrap:wrap;gap:.6rem}
 .cc button{cursor:pointer;font-size:.95rem;padding:.8rem 1rem;flex:1 1 0;white-space:nowrap}
-@media(max-width:480px){.cc{left:.5rem;right:.5rem;bottom:.5rem;padding:.8rem .9rem .9rem;font-size:.92rem}.cc p{margin-bottom:.65rem}.cc button{font-size:.85rem;padding:.7rem .4rem}}
 .cc .btn.ghost{color:var(--ink);border-color:var(--ink)}
 .cc .btn.ghost:hover{background:rgba(0,0,0,.06)}
-@media print{.cc{display:none}}
+
+/* Fester Kaufbalken (nur Handy, nur e-book.html) */
+.bb{display:none}
+
+@media (max-width:767px){
+  /* Cookie-Hinweis als flache Leiste am unteren Rand, beide Knöpfe gleich groß nebeneinander */
+  .cc{left:0;right:0;bottom:0;max-width:none;border-width:1px 0 0;border-radius:0;box-shadow:0 -4px 18px rgba(0,0,0,.14);padding:.3rem .75rem calc(.4rem + env(safe-area-inset-bottom));font-size:.85rem;line-height:1.25}
+  .cc p{margin:0 0 .3rem}
+  .cc .ccb{flex-wrap:nowrap;gap:.5rem}
+  .cc button{font-size:.85rem;padding:0 .5rem;min-height:40px}
+  /* Ist der Kaufbalken da, sitzt der Hinweis darüber */
+  .bb-on .cc{bottom:calc(60px + env(safe-area-inset-bottom));padding-bottom:.4rem}
+
+  .bb{display:flex;align-items:center;justify-content:space-between;gap:.75rem;position:fixed;left:0;right:0;bottom:0;z-index:40;height:calc(60px + env(safe-area-inset-bottom));padding:0 .9rem env(safe-area-inset-bottom);background:var(--cream);border-top:1px solid var(--rule);box-shadow:0 -4px 18px rgba(0,0,0,.12);visibility:hidden;transform:translateY(100%);transition:transform .25s ease,visibility 0s .25s}
+  .bb.on{visibility:visible;transform:none;transition:transform .25s ease}
+  .bb p{margin:0;display:flex;flex-direction:column;line-height:1.1}
+  .bb b{font-family:'CG',Georgia,serif;font-weight:600;font-size:1.65rem;color:var(--terra)}
+  .bb span{font-family:'Pop',sans-serif;font-size:.72rem;color:var(--muted)}
+  .bb .btn{padding:.7rem 1.2rem;white-space:nowrap}
+  /* e-book.html: Kopf straffen, damit der Kaufknopf beim ersten Laden über der Leiste frei ist;
+     der Absatz „Ein E-Book zum Mitschreiben …“ rutscht unter die Knöpfe (Wortlaut unverändert) */
+  .has-bb .pagehead{padding-top:1.5rem}
+  .has-bb .pagehead h1{font-size:2.3rem}
+  .has-bb .pagehead .sub{margin-bottom:1.1rem}
+  .has-bb .pagehead .book>div{display:flex;flex-direction:column}
+  .has-bb .pagehead .book>div>.text{order:1;margin:.4rem 0 0}
+  /* Platz am Seitenende, damit der Balken die Fußzeilen-Links nicht verdeckt */
+  .has-bb footer{padding-bottom:calc(2.5rem + 60px + env(safe-area-inset-bottom))}
+  /* solange der Cookie-Hinweis offen ist, zusätzlich Platz für ihn (Impressum/Datenschutz bleiben erreichbar) */
+  .cc:not([hidden])~footer{padding-bottom:calc(2.5rem + 96px + env(safe-area-inset-bottom))}
+  .has-bb .cc:not([hidden])~footer{padding-bottom:calc(2.5rem + 156px + env(safe-area-inset-bottom))}
+}
+@media (prefers-reduced-motion:reduce){.bb,.bb.on{transition:none}}
+@media print{.cc,.bb{display:none}}

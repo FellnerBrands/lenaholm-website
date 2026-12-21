@@ -15,7 +15,7 @@
 <link rel="preload" href="fonts/eb-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="has-bb">
 <a class="skip" href="#inhalt">Zum Inhalt</a>
 <header class="top solid"><div class="wrap">
 <a class="logo" href="./" aria-label="Lena Holm, Startseite">Lena Holm</a>
@@ -39,6 +39,10 @@
 <h2>Dreißig Tage, vier Wochen, zwei Briefe</h2>
 <p class="text lead">Jeden Tag eine Geschichte aus meinem Leben und eine kleine Aufgabe für dich. Manchmal eine schöne Erinnerung, manchmal eine, bei der ich heute noch den Kopf schüttele. Meistens über mich selbst.</p>
 <div class="weeks"><div class="week"><h3>Menschen</h3><p class="span">1996 bis 2002</p><p class="q">Die Sommer in Stillvik, mein Großvater, meine Eltern und eine Freundin, die immer zuerst anrief.</p><ol><li><b>1</b><span>Die Teetasse <span class=small>1996</span></span></li><li><b>2</b><span>Die Postkarten <span class=small>1997</span></span></li><li><b>3</b><span>Der Reifendruck <span class=small>1998</span></span></li><li><b>4</b><span>Ein Pferd im Pool <span class=small>1999</span></span></li><li><b>5</b><span>Der Kompass <span class=small>2000</span></span></li><li><b>6</b><span>Steine vom Steg <span class=small>2001</span></span></li><li><b>7</b><span>Der letzte Anruf <span class=small>2002</span></span></li></ol></div><div class="week"><h3>Mut</h3><p class="span">2003 bis 2015</p><p class="q">Jugend, Studium, der Weg nach New York. Die Jahre, in denen ich lernte, Entscheidungen zu treffen.</p><ol><li><b>8</b><span>Die gepackte Tasche <span class=small>2003</span></span></li><li><b>9</b><span>Die Schublade <span class=small>2006</span></span></li><li><b>10</b><span>Der Küchentisch <span class=small>2009</span></span></li><li><b>11</b><span>Das Foto <span class=small>2011</span></span></li><li><b>12</b><span>Miriams Akte <span class=small>2013</span></span></li><li><b>13</b><span>Zwei Uhr nachts <span class=small>2014</span></span></li><li><b>14</b><span>Nächsten Sommer <span class=small>2015</span></span></li></ol></div><div class="week"><h3>Zeit</h3><p class="span">2016 bis 2022</p><p class="q">New York, die Arbeit und die Jahre, in denen ich „keine Zeit“ hatte. Ich hatte übrigens ziemlich viel Zeit. Ich habe sie nur woanders hingelegt.</p><ol><li><b>15</b><span>Das Wetter in Tokio <span class=small>2016</span></span></li><li><b>16</b><span>Der leere Stuhl <span class=small>2017</span></span></li><li><b>17</b><span>Sprachnachrichten <span class=small>2018</span></span></li><li><b>18</b><span>Der Mann aus 4B <span class=small>2019</span></span></li><li><b>19</b><span>Drei Stimmen <span class=small>2020</span></span></li><li><b>20</b><span>Die zweite Sektflöte <span class=small>2021</span></span></li><li><b>21</b><span>Der Zettel <span class=small>2022</span></span></li></ol></div><div class="week"><h3>Körper und Alltag</h3><p class="span">2022 bis 2026</p><p class="q">Die Jahre, in denen ich sehr müde wurde und das lange für eine Leistung hielt. Und in denen ich zufällig ein paar kleine Dinge wiedergefunden habe.</p><ol><li><b>22</b><span>Der kühle Tisch <span class=small>2022</span></span></li><li><b>23</b><span>Vierzig Blocks <span class=small>2023</span></span></li><li><b>24</b><span>Opas Fischsuppe <span class=small>2023</span></span></li><li><b>25</b><span>Alles gut <span class=small>2024</span></span></li><li><b>26</b><span>Der Ahorn <span class=small>2024</span></span></li><li><b>27</b><span>Coney Island <span class=small>2025</span></span></li><li><b>28</b><span>Gerade jetzt <span class=small>2026</span></span></li></ol></div><div class="week"><h3>Zwei Briefe</h3><p class="span">Tag 29 und 30</p><p class="q">Zwei Tage, zwei Briefe. Einer von dir an dich. Und einer von mir an mich, den ich nicht abschicken darf.</p><ol><li><b>29</b><span>Ein Brief an dich</span></li><li><b>30</b><span>Liebe Lena</span></li></ol></div></div>
+<div class="buymid">
+<p class="price"><b>9,90 €</b> <span>Einführungspreis bis 31. Dezember, danach 14,90 €</span><br><small>PDF, 85 Seiten, sofort zum Download · inkl. MwSt.</small></p>
+<div class="actions"><a class="btn" href="https://www.checkout-ds24.com/product/767030?voucher=EINFUEHRUNG" rel="noopener">E-Book kaufen</a><a class="btn ghost" href="leseprobe.html">Erst reinlesen</a></div>
+</div>
 </div></section>
 
 <section><div class="wrap">
@@ -73,8 +77,30 @@
 <div class="actions"><a class="btn" href="https://www.checkout-ds24.com/product/767030?voucher=EINFUEHRUNG" rel="noopener">E-Book kaufen</a><a class="btn ghost" href="leseprobe.html">Leseprobe lesen</a></div>
 </div></section>
 </main>
+<div id="bb" class="bb"><p><b>9,90 €</b><span>bis 31. Dezember</span></p><a class="btn" href="https://www.checkout-ds24.com/product/767030?voucher=EINFUEHRUNG" rel="noopener">E-Book kaufen</a></div>
+<script>
+(function () {
+  var bar = document.getElementById('bb');
+  var btns = document.querySelectorAll('main a[href*="checkout-ds24.com"]');
+  if (!bar || !btns.length || !('IntersectionObserver' in window)) return;
+  var seen = new Set(), passed = false;
+  function upd() {
+    var on = passed && seen.size === 0;
+    bar.classList.toggle('on', on);
+    document.body.classList.toggle('bb-on', on);
+  }
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) {
+      if (e.isIntersecting) seen.add(e.target); else seen.delete(e.target);
+      if (e.target === btns[0]) passed = !e.isIntersecting && e.boundingClientRect.top < 0;
+    });
+    upd();
+  });
+  btns.forEach(function (b) { io.observe(b); });
+})();
+</script>
 <div id="cc" class="cc" role="dialog" aria-label="Cookie-Hinweis" hidden>
-<p>Darf ich mit einem Cookie von Google messen, ob meine Werbung funktioniert? Das hilft mir, das Buch bekannt zu machen. Mehr passiert damit nicht. <a href="datenschutz.html">Mehr dazu</a></p>
+<p>Darf ich mit einem Google-Cookie messen, ob meine Werbung funktioniert? <a href="datenschutz.html">Mehr dazu</a></p>
 <div class="ccb"><button type="button" class="btn" data-cc="all">Ja, gern</button><button type="button" class="btn ghost" data-cc="min">Nein, danke</button></div>
 </div>
 <footer><div class="wrap">
