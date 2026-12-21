@@ -7,15 +7,18 @@
 .vk .nw{white-space:nowrap}
 .vk-more{font-family:'Pop',sans-serif;font-size:.9rem;margin:.9rem 0 0}
 .vk-lead{font-size:1.35rem;line-height:1.45;margin-bottom:0}
+.vk-after{font-size:1.35rem;line-height:1.45;margin:2.4rem 0 0}
+.vk-after+.vk-quote{margin-top:1rem}
+.vk-kick{font-family:'Pop',sans-serif;font-weight:500;font-size:.85rem;line-height:1.45;color:var(--terra);margin:0 0 .7rem}
 .vk-quote{font-family:'CG',Georgia,serif;font-style:italic;font-weight:500;font-size:clamp(1.75rem,4.6vw,2.4rem);line-height:1.22;color:var(--terra);margin:2.8rem 0 0;text-wrap:balance}
 
 /* 1 Erster Bildschirm */
 .vk .vk-hero{padding:0 0 2.5rem}
 .vk-hero .wrap{padding:0}
-.vk-hero img{width:100%;height:clamp(9.5rem,calc(100svh - 27.5rem),23rem);object-fit:cover;object-position:50% 20%}
+.vk-hero img{width:100%;height:clamp(5.5rem,calc(100svh - 34.4rem),23rem);object-fit:cover;object-position:50% 29%}
 .vk-hero-text{padding:0 1.5rem}
-.vk-hero h1{font-size:1.72rem;line-height:1.1;margin:1rem 0 .45rem;text-wrap:balance}
-.vk-hero .sub{font-size:1.125rem;line-height:1.38;margin:0 0 .7rem}
+.vk-hero h1{font-size:1.62rem;line-height:1.08;margin:.8rem 0 .4rem;text-wrap:balance}
+.vk-hero .sub{font-size:1.125rem;line-height:1.33;margin:0 0 .6rem}
 .vk-price{display:flex;align-items:center;gap:.25rem .6rem;margin:0;line-height:1.15}
 .vk-price s{color:var(--muted);font-size:1.15rem;white-space:nowrap}
 .vk-price b{font-family:'CG',Georgia,serif;font-weight:600;font-size:2.35rem;line-height:1;color:var(--terra);white-space:nowrap}
@@ -102,10 +105,10 @@
 @media (min-width:768px){
   .vk .vk-hero{padding:clamp(2.5rem,4vw,3rem) 0 clamp(3rem,5vw,4.5rem)}
   .vk-hero .wrap{padding:0 1.5rem;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(2rem,5vw,4.5rem);align-items:center}
-  .vk-hero img{order:2;height:auto;max-height:min(36rem,78vh);aspect-ratio:4/5;border-radius:3px}
+  .vk-hero img{order:2;height:auto;max-height:min(36rem,78vh);aspect-ratio:4/5;border-radius:3px;object-position:50% 20%}
   .vk-hero-text{padding:0}
-  .vk-hero h1{font-size:clamp(2.5rem,4.4vw,3.7rem);line-height:1.05;margin:0 0 .5em}
-  .vk-hero .sub{font-size:1.35rem;margin-bottom:1.4rem;max-width:28rem}
+  .vk-hero h1{font-size:clamp(2.3rem,3.9vw,3.3rem);line-height:1.05;margin:0 0 .5em}
+  .vk-hero .sub{font-size:1.25rem;line-height:1.45;margin-bottom:1.3rem;max-width:32rem}
   .vk-price b{font-size:3rem}
   .vk-price s{font-size:1.35rem}
   .vk-price span{font-size:.9rem}
