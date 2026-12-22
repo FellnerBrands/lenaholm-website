@@ -15,7 +15,7 @@
 /* 1 Erster Bildschirm */
 .vk .vk-hero{padding:0 0 2.5rem}
 .vk-hero .wrap{padding:0}
-.vk-hero img{width:100%;height:clamp(5.5rem,calc(100svh - 34.4rem),23rem);object-fit:cover;object-position:50% 29%}
+.vk-hero img{width:100%;height:11rem;height:clamp(5.5rem,calc(100svh - 34.4rem),23rem);object-fit:cover;object-position:50% 29%}   /* 11rem: Rückfall ohne svh */
 .vk-hero-text{padding:0 1.5rem}
 .vk-hero h1{font-size:1.62rem;line-height:1.08;margin:.8rem 0 .4rem;text-wrap:balance}
 .vk-hero .sub{font-size:1.125rem;line-height:1.33;margin:0 0 .6rem}
@@ -113,6 +113,21 @@
 /* Kopf am Handy flacher, damit der erste Bildschirm mehr Platz hat */
 @media (max-width:767px){
   .vk-page .top .wrap{padding-top:.55rem;padding-bottom:.55rem}
+}
+
+/* Handy: Kopfbereich füllt genau den ersten Bildschirm (100svh minus Kopfzeile, 3.27rem hoch).
+   Das Bild nimmt den Platz, der über dem Text bleibt: mindestens die bisherige Höhe, höchstens 60 % der Bildschirmhöhe.
+   Je höher das Bild, desto weiter oben der Ausschnitt (mehr Haar); das Quellbild endet oben am Haar, mehr gibt es nicht her. */
+@supports (min-height:100svh){
+  @media (max-width:767px){
+    .vk .vk-hero{display:flex;flex-direction:column;min-height:calc(100svh - 3.27rem)}
+    .vk-hero .wrap{flex:1 1 auto;display:flex;flex-direction:column;width:100%}
+    .vk-hero img{flex:1 1 auto;max-height:60svh}
+  }
+  @media (max-width:767px) and (min-height:700px){.vk-hero img{object-position:50% 24%}}
+  @media (max-width:767px) and (min-height:740px){.vk-hero img{object-position:50% 20%}}
+  @media (max-width:767px) and (min-height:780px){.vk-hero img{object-position:50% 14%}}
+  @media (max-width:767px) and (min-height:840px){.vk-hero img{object-position:50% 10%}}
 }
 
 @media (min-width:768px){
