@@ -12,7 +12,7 @@
 :root{
   --cream:#f8f3ea; --sand:#f1e9da; --terra:#a9553a; --terra-dark:#8a4129;
   --ink:#2b2622; --muted:#7a6c5c; --rule:#dccbb0; --fjord:#243039; --fjord-text:#e9e2d6;
-  --measure:34rem;
+  --measure:34rem; --rot:#b3261e;
 }
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -193,7 +193,11 @@ footer .ki{max-width:32rem}
 .offer ul{margin:0 0 1.2rem;padding-left:1.2rem;font-size:1.05rem}
 .offer li{margin-bottom:.3rem}
 .offer li::marker{color:var(--terra)}
-.offer .price s{color:var(--muted);font-size:1.25rem;margin-right:.3rem}
+.offer .price s{font-size:1.55rem;margin-right:.3rem}
+/* Alter Preis in Rot und Etikett „Du sparst …“ (nur solange PRICE_OLD in build_site.py gesetzt ist) */
+.price s,.vk-price s,.bb s{color:var(--rot);text-decoration:line-through;text-decoration-color:var(--rot);text-decoration-thickness:2px;white-space:nowrap}
+.spar{display:inline-block;font-family:'Pop',sans-serif;font-weight:500;font-size:.75rem;line-height:1.2;white-space:nowrap;color:var(--rot);background:rgba(179,38,30,.07);border:1px solid rgba(179,38,30,.5);border-radius:3px;padding:.22rem .5rem}
+.price .spar{vertical-align:.3em}
 .offer .more{font-family:'Pop',sans-serif;font-size:.9rem;margin:0}
 .others{list-style:none;padding:0;margin:0;font-size:1.1rem}
 .others li{padding:.7rem 0;border-top:1px solid var(--rule)}
@@ -244,9 +248,10 @@ footer .ki{max-width:32rem}
 
   .bb{display:flex;align-items:center;justify-content:space-between;gap:.75rem;position:fixed;left:0;right:0;bottom:0;z-index:40;height:calc(60px + env(safe-area-inset-bottom));padding:0 .9rem env(safe-area-inset-bottom);background:var(--cream);border-top:1px solid var(--rule);box-shadow:0 -4px 18px rgba(0,0,0,.12);visibility:hidden;transform:translateY(100%);transition:transform .25s ease,visibility 0s .25s}
   .bb.on{visibility:visible;transform:none;transition:transform .25s ease}
-  .bb p{margin:0;display:flex;flex-direction:column;line-height:1.1}
+  .bb p{margin:0;display:grid;grid-template-columns:auto auto;justify-content:start;align-items:baseline;column-gap:.4rem;line-height:1.1}
+  .bb s{font-size:1.1rem}
   .bb b{font-family:'CG',Georgia,serif;font-weight:600;font-size:1.65rem;color:var(--terra)}
-  .bb span{font-family:'Pop',sans-serif;font-size:.72rem;color:var(--muted)}
+  .bb span{grid-column:1/-1;font-family:'Pop',sans-serif;font-size:.72rem;color:var(--muted)}
   .bb .btn{padding:.7rem 1.2rem;white-space:nowrap}
   /* e-book.html: Kopf straffen, damit der Kaufknopf beim ersten Laden über der Leiste frei ist;
      der Absatz „Ein E-Book zum Mitschreiben …“ rutscht unter die Knöpfe (Wortlaut unverändert) */
