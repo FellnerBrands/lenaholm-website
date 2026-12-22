@@ -12,7 +12,7 @@
 :root{
   --cream:#f8f3ea; --sand:#f1e9da; --terra:#a9553a; --terra-dark:#8a4129;
   --ink:#2b2622; --muted:#7a6c5c; --rule:#dccbb0; --fjord:#243039; --fjord-text:#e9e2d6;
-  --measure:34rem; --rot:#b3261e;
+  --measure:34rem; --rot:#b3261e; --muted-dark:#5f5346;
 }
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -31,6 +31,7 @@ h3{font-size:1.6rem;margin-bottom:.4em}
 .small{font-size:.95rem;color:var(--muted)}
 .skip{position:absolute;left:-999px;top:0;background:var(--ink);color:#fff;padding:.5rem 1rem;z-index:10}
 .skip:focus{left:1rem}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 
 /* Kopfzeile */
 .top{position:absolute;inset:0 0 auto 0;z-index:3}
@@ -124,7 +125,7 @@ section{padding:clamp(4rem,10vw,7.5rem) 0}
 .price{margin:0 0 1.1rem;font-size:1.05rem;line-height:1.45}
 .price b{font-family:'CG';font-weight:600;font-size:2.4rem;color:var(--terra);vertical-align:-.12em;margin-right:.35rem}
 .dark .price b{color:#f1c9a8}
-.price small{font-size:.9rem;color:var(--muted)}
+.price small{font-size:.9rem;color:var(--muted-dark)}
 .dark .price small{color:#b9ad9c}
 
 /* Leseprobe */
@@ -251,7 +252,7 @@ footer .ki{max-width:32rem}
   .bb p{margin:0;display:grid;grid-template-columns:auto auto;justify-content:start;align-items:baseline;column-gap:.4rem;line-height:1.1}
   .bb s{font-size:1.1rem}
   .bb b{font-family:'CG',Georgia,serif;font-weight:600;font-size:1.65rem;color:var(--terra)}
-  .bb span{grid-column:1/-1;font-family:'Pop',sans-serif;font-size:.72rem;color:var(--muted)}
+  .bb span{grid-column:1/-1;font-family:'Pop',sans-serif;font-size:.8125rem;color:var(--muted-dark)}
   .bb .btn{padding:.7rem 1.2rem;white-space:nowrap}
   /* e-book.html: Kopf straffen, damit der Kaufknopf beim ersten Laden über der Leiste frei ist;
      der Absatz „Ein E-Book zum Mitschreiben …“ rutscht unter die Knöpfe (Wortlaut unverändert) */

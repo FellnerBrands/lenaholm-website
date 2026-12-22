@@ -22,7 +22,7 @@
 .vk-price{display:flex;flex-wrap:wrap;align-items:center;gap:.2rem .6rem;margin:0;line-height:1.15}
 .vk-price s{font-size:1.45rem}
 .vk-price b{font-family:'CG',Georgia,serif;font-weight:600;font-size:2.35rem;line-height:1;color:var(--terra);white-space:nowrap}
-.vk-price span{flex:1 0 100%;font-family:'Pop',sans-serif;font-size:clamp(.7rem,3.1vw,.8rem);line-height:1.3;color:var(--muted)}   /* passt am Handy ab 360 px Breite in eine Zeile */
+.vk-price span{flex:1 0 100%;font-family:'Pop',sans-serif;font-size:clamp(.7rem,3.1vw,.8rem);line-height:1.3;color:var(--muted-dark)}   /* passt am Handy ab 360 px Breite in eine Zeile */
 .vk .vk-hero .actions{margin-top:.8rem}
 .vk-hero .btn{flex:1 1 auto;text-align:center;font-size:1.05rem}
 
@@ -80,7 +80,7 @@
 /* Zusage unter dem Kaufknopf */
 .vk-safe{display:flex;align-items:flex-start;gap:.5rem;font-family:'Pop',sans-serif;font-weight:500;font-size:1rem;line-height:1.35;color:var(--ink);margin:1rem 0 0}
 .vk-safe svg{flex:none;width:1.35em;height:1.35em;color:var(--terra)}
-.vk-safe.klein{font-weight:400;font-size:.8rem;gap:.35rem;margin-top:.6rem}
+.vk-safe.klein{font-weight:400;font-size:.92rem;gap:.35rem;margin-top:.6rem}
 
 /* 7 Angebot */
 .vk .offer h2{font-size:clamp(1.8rem,4vw,2.3rem);margin-bottom:.35em}
@@ -110,8 +110,9 @@
 .vk .faq details p{font-size:1.125rem}
 .vk .faq{max-width:none}
 
-/* Kopf am Handy flacher, damit der erste Bildschirm mehr Platz hat */
+/* Kopf am Handy flacher, damit der erste Bildschirm mehr Platz hat; Kaufknöpfe über die volle Breite */
 @media (max-width:767px){
+  .vk .actions .btn{flex:1 1 100%;text-align:center}
   .vk-page .top .wrap{padding-top:.55rem;padding-bottom:.55rem}
 }
 
@@ -158,7 +159,7 @@
 
 /* Sanftes Einblenden (Klasse .fade setzt das Skript; ohne Skript bleibt alles sichtbar) */
 @media (prefers-reduced-motion:no-preference){
-  .vk .fade{opacity:0;transform:translateY(10px);transition:opacity .8s ease,transform .8s ease}
+  .vk .fade{opacity:0;transform:translateY(10px);transition:opacity .2s ease,transform .2s ease}
   .vk .fade.in{opacity:1;transform:none}
 }
 @media print{.vk .fade{opacity:1;transform:none}}
